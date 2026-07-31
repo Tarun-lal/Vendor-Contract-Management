@@ -1,2 +1,5 @@
-# Vendor-Contract-Management
-Templates, negotiation frameworks, vendor scorecards, SLA matrices, and contract governance models.
+/MSA-Templates
+/SoW-Frameworks
+/SLA-Matrices
+/Vendor-Scorecards
+/Contract-Governance
